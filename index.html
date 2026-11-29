@@ -320,18 +320,144 @@ function showPresentation() {
 }
 </script>
 
-                        <h3>Presentation 02</h3>
+                      
+<!-- VIDEO PRESENTATION SECTION -->
 
-                        <p>
-                            Second presentation topic.
-                            Add your presentation materials here.
-                        </p>
+<section id="video-presentation">
 
-                        <a href="#">View Presentation →</a>
-                    </div>
+    <div class="video-container">
 
-                </div>
-            </section>
+        <div class="video-heading">
+            <span class="section-label">MY PRESENTATION</span>
+
+            <h2>Website Introduction</h2>
+
+            <p>
+                Watch my presentation to discover
+                the design, features and development
+                of my website project.
+            </p>
+        </div>
+
+        <div class="video-card">
+
+            <video
+                controls
+                playsinline
+                preload="metadata"
+                poster="khang_mai_website_qr.png">
+
+                <source
+                    src="presetation.mp4"
+                    type="video/mp4">
+
+                Your browser does not support
+                HTML5 video.
+            </video>
+
+        </div>
+
+        <p class="video-caption">
+            Gon — A Lighter Day | Website Presentation
+        </p>
+
+    </div>
+
+</section>
+
+
+<style>
+
+/* VIDEO SECTION */
+
+#video-presentation {
+    padding: 90px 20px;
+    background: #f7f8f5;
+}
+
+.video-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.video-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-label {
+    color: #23644b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.video-heading h2 {
+    color: #263e35;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.video-heading p {
+    color: #78857b;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* VIDEO PLAYER */
+
+.video-card {
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.video-card video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #000;
+    border-radius: 12px;
+}
+
+.video-caption {
+    text-align: center;
+    color: #78857b;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #video-presentation {
+        padding: 55px 15px;
+    }
+
+    .video-heading h2 {
+        font-size: 27px;
+    }
+
+    .video-heading p {
+        font-size: 14px;
+    }
+
+    .video-card {
+        padding: 6px;
+        border-radius: 12px;
+    }
+
+}
+
+</style>
+
 
     
             <!-- WEEKLY ASSIGNMENTS -->
